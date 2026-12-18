@@ -4,6 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initSpaceCanvas();
+  initTypingSlogan();
   initNavbar();
   initLogoSwitcher();
   initRevealAndCounters();
@@ -19,6 +20,59 @@ document.addEventListener('DOMContentLoaded', () => {
     yearEl.textContent = new Date().getFullYear();
   }
 });
+
+/* ----------------------------------------------------------
+   0. ROTATING / TYPING CRYPTO SLOGAN STRIP IN HERO
+   ---------------------------------------------------------- */
+function initTypingSlogan() {
+  const el = document.getElementById('typingSlogan');
+  if (!el) return;
+
+  const slogans = [
+    'KEEP LEARNING. KEEP EARNING.',
+    'Learn Today. Earn Tomorrow. Freedom Forever.',
+    'Bear or Bull, Keep Building.',
+    'Small Steps. Big Bags.',
+    'Stay Early. Earning More.',
+    'Hodl Your Dreams. Build Your Freedom.',
+  ];
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    el.textContent = slogans[0];
+    return;
+  }
+
+  let sIdx = 0;
+  let cIdx = slogans[0].length;
+  let deleting = true;
+
+  function step() {
+    const current = slogans[sIdx];
+    if (!deleting) {
+      cIdx++;
+      el.textContent = current.slice(0, cIdx);
+      if (cIdx >= current.length) {
+        deleting = true;
+        setTimeout(step, 2200);
+        return;
+      }
+      setTimeout(step, 46);
+    } else {
+      cIdx--;
+      el.textContent = current.slice(0, cIdx);
+      if (cIdx <= 0) {
+        deleting = false;
+        sIdx = (sIdx + 1) % slogans.length;
+        setTimeout(step, 260);
+        return;
+      }
+      setTimeout(step, 24);
+    }
+  }
+
+  // Keep the opening slogan visible immediately on load before rotating
+  setTimeout(step, 2500);
+}
 
 /* ----------------------------------------------------------
    1. INTERACTIVE WEB3 SPACE CONSTELLATION CANVAS
@@ -43,8 +97,9 @@ function initSpaceCanvas() {
   }
 
   function createScene() {
-    const nodeCount = Math.min(68, Math.max(26, Math.floor((width * height) / 23000)));
-    const starCount = Math.min(110, Math.max(45, Math.floor((width * height) / 14000)));
+    const isMobile = width < 768;
+    const nodeCount = isMobile ? 20 : Math.min(60, Math.max(24, Math.floor((width * height) / 25000)));
+    const starCount = isMobile ? 35 : Math.min(95, Math.max(40, Math.floor((width * height) / 16000)));
 
     particles = Array.from({ length: nodeCount }, () => {
       const isGold = Math.random() < 0.34;
@@ -260,7 +315,7 @@ function initRevealAndCounters() {
           }
         });
       },
-      { threshold: 0.14 }
+      { threshold: 0.06, rootMargin: '0px 0px -18px 0px' }
     );
 
     reveals.forEach((el) => observer.observe(el));
@@ -274,7 +329,7 @@ function initRevealAndCounters() {
           }
         });
       },
-      { threshold: 0.3 }
+      { threshold: 0.2 }
     );
 
     counters.forEach((el) => counterObserver.observe(el));
@@ -289,8 +344,15 @@ function initRevealAndCounters() {
 function animateCounter(el) {
   const target = parseInt(el.dataset.target || '0', 10);
   const suffix = el.dataset.suffix || '';
-  const start = target > 1000 ? target - 120 : 0;
-  const duration = 1100;
+  if (!target) return;
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    el.textContent = `${target}${suffix}`;
+    return;
+  }
+
+  const start = target > 1000 ? target - 7 : Math.max(1, target - 3);
+  const duration = 560;
   const startTime = performance.now();
 
   function tick(now) {
@@ -300,6 +362,8 @@ function animateCounter(el) {
     el.textContent = `${current}${suffix}`;
     if (progress < 1) {
       requestAnimationFrame(tick);
+    } else {
+      el.textContent = `${target}${suffix}`;
     }
   }
 
@@ -384,7 +448,46 @@ const PROJECT_DATA = {
     highlights: [
       'Hands-on exploration of fast Solana DeFi & Web3 apps',
       'Early ecosystem project tracking & risk-aware insights',
-      'Shared key updates & tutorials with Team A.S TECH followers',
+      'Shared key updates & tutorials with @astechoffer followers',
+    ],
+  },
+  optimism: {
+    tag: 'LAYER 2 • OP STACK SUPERCHAIN',
+    title: 'OPTIMISM',
+    handle: '@Optimism',
+    twitter: 'https://x.com/Optimism',
+    twitterLabel: 'FOLLOW @OPTIMISM ON X ↗',
+    desc: 'Optimism is a fast, low-cost Ethereum Layer-2 rollup powering the OP Stack Superchain ecosystem. Explored early quests, bridging tools, DeFi apps, and community updates.',
+    highlights: [
+      'Early Optimism Quest campaigns & Layer-2 bridging experience',
+      'Tracked OP Stack Superchain launches & ecosystem news',
+      'Shared step-by-step guides & reminders on @astechoffer',
+    ],
+  },
+  starknet: {
+    tag: 'LAYER 2 • STARK ZK-ROLLUP',
+    title: 'STARKNET',
+    handle: '@Starknet',
+    twitter: 'https://x.com/Starknet',
+    twitterLabel: 'FOLLOW @STARKNET ON X ↗',
+    desc: 'Starknet is a decentralized validity-rollup scaling Ethereum with STARK cryptographic proofs and Cairo smart contracts. Followed closely from early wallet & testnet stages.',
+    highlights: [
+      'Hands-on early testnet wallet setup & dApp exploration',
+      'Tracked STARK ZK ecosystem milestones & community updates',
+      'Curated practical Web3 tutorials for @astechoffer members',
+    ],
+  },
+  zksync: {
+    tag: 'LAYER 2 • ZK ERA ROLLUP',
+    title: 'ZKSYNC',
+    handle: '@zksync',
+    twitter: 'https://x.com/zksync',
+    twitterLabel: 'FOLLOW @ZKSYNC ON X ↗',
+    desc: 'zkSync is a zero-knowledge Ethereum Layer-2 designed for fast, affordable transactions and native account abstraction. Explored early Era bridges, DEXs, and community campaigns.',
+    highlights: [
+      'Early zkSync Era bridging, swap & DeFi ecosystem tracking',
+      'Monitored zero-knowledge L2 launches & security tips',
+      'Shared timely updates & DYOR checklists on @astechoffer',
     ],
   },
 };
@@ -526,9 +629,9 @@ function initContactForm() {
     const topic = document.getElementById('subject').value;
     const msg = document.getElementById('message').value.trim();
 
-    const subject = encodeURIComponent(`[A.S-TECH Web3] ${topic} — from ${name}`);
+    const subject = encodeURIComponent(`[RAJA WEB3] ${topic} — from ${name}`);
     const body = encodeURIComponent(
-      `Hi ༒🆁🅰🅹🅰༒ [A.S-TECH ADMIN],\n\n${msg}\n\n—\nFrom: ${name}\nSent via A.S-TECH Web3 Portfolio`
+      `Hi RAJA WEB3,\n\n${msg}\n\n—\nFrom: ${name}\nSent via RAJA WEB3 Portfolio`
     );
 
     window.location.href = `mailto:anubhabaswainraja@gmail.com?subject=${subject}&body=${body}`;
