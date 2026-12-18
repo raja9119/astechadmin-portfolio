@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRYPTO ENTHUSIAST — A-S TECH ADMIN [WEB3]</title>
+  <meta name="description" content="Personal Crypto & Web3 portfolio of ༒🆁🅰🅹🅰༒ (Anubhaba Swain) — A-S TECH ADMIN [WEB3] from Bhubaneswar, Odisha. Active since 2019. Channel: @astechoffer. Ecosystems: Aptos, Arbitrum, Sui, Solana." />
+  <meta name="theme-color" content="#04070d" />
+  <link rel="icon" type="image/jpeg" href="assets/channel-logo.jpg" />
+
+  <!-- Futuristic Web3 Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Web3 Interactive Space Canvas -->
+  <canvas id="spaceCanvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Mesh Glow Layers -->
+  <div class="ambient-glow glow-cyan" aria-hidden="true"></div>
+  <div class="ambient-glow glow-gold" aria-hidden="true"></div>
+  <div class="ambient-glow glow-ember" aria-hidden="true"></div>
+  <div class="scanline-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="A.S-TECH Home">
+        <div class="brand-logo-wrap">
+          <img src="assets/personal-logo-clean.png" alt="Team A.S Tech Logo" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">CRYPTO ENTHUSIAST</span>
+          <span class="brand-sub">A-S TECH ADMIN [WEB3]</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+        <a href="#journey" class="nav-link">JOURNEY</a>
+        <a href="#channel" class="nav-link">CHANNEL</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+        <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm nav-mobile-cta">
+          <span class="btn-shine" aria-hidden="true"></span>
+          JOIN @ASTECHOFFER
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+          <span class="btn-shine" aria-hidden="true"></span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          JOIN @ASTECHOFFER
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>WEB3 VETERAN • SINCE 2019 • BHUBANESWAR, ODISHA</span>
+          </div>
+
+          <div class="hero-identity">
+            <span class="raja-name">༒🆁🅰🅹🅰༒</span>
+          </div>
+
+          <h1 class="hero-title">
+            CRYPTO<br />
+            <span class="gradient-gold-cyan">ENTHUSIAST</span>
+          </h1>
+          <div class="hero-sub-brand">A-S TECH ADMIN [WEB3]</div>
+
+          <p class="hero-desc">
+            In the crypto space since <strong>2019</strong> with hands-on experience across early Layer-1 &amp; Layer-2 ecosystems, testnets, airdrops, and community research. Sharing daily opportunities &amp; verified Web3 updates on <strong>@astechoffer</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+              <span class="btn-shine" aria-hidden="true"></span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+              OPEN @ASTECHOFFER
+            </a>
+
+            <a href="#projects" class="btn btn-outline-gold btn-lg">
+              EXPLORE PROJECTS
+            </a>
+
+            <button type="button" class="btn btn-glass btn-lg copy-btn" data-copy="anubhabaswainraja@gmail.com" data-label="EMAIL COPIED">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              COPY EMAIL
+            </button>
+          </div>
+
+          <!-- Quick Chain Handles Strip -->
+          <div class="hero-chains">
+            <span class="chains-label">EARLY ECOSYSTEMS:</span>
+            <a href="https://x.com/Aptos" target="_blank" rel="noopener noreferrer" class="chain-chip">@APTOS</a>
+            <a href="https://x.com/arbitrum" target="_blank" rel="noopener noreferrer" class="chain-chip">@ARBITRUM</a>
+            <a href="https://x.com/SuiNetwork" target="_blank" rel="noopener noreferrer" class="chain-chip">@SUINETWORK</a>
+            <a href="https://x.com/solana" target="_blank" rel="noopener noreferrer" class="chain-chip">@SOLANA</a>
+          </div>
+        </div>
+
+        <!-- Right Visual: Futuristic Orbital Logo Showcase -->
+        <div class="hero-visual reveal">
+          <div class="orbital-stage" id="orbitalStage">
+            <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-mid" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+
+            <!-- Floating Ecosystem Nodes -->
+            <div class="orbit-node node-1" title="Aptos">APT</div>
+            <div class="orbit-node node-2" title="Arbitrum">ARB</div>
+            <div class="orbit-node node-3" title="Sui">SUI</div>
+            <div class="orbit-node node-4" title="Solana">SOL</div>
+
+            <!-- Main Core Emblem Card -->
+            <div class="emblem-core tilt-card" data-active="channel" id="emblemCore">
+              <div class="emblem-frame">
+                <img src="assets/channel-logo.jpg" alt="ASTECH EARNING Channel Logo" class="emblem-img emblem-channel active" id="emblemChannel" />
+                <img src="assets/personal-logo-clean.png" alt="Team A.S Tech Personal Logo" class="emblem-img emblem-personal" id="emblemPersonal" />
+              </div>
+              <div class="emblem-glow-ring" aria-hidden="true"></div>
+            </div>
+
+            <!-- Floating Secondary Mini Badge -->
+            <div class="floating-badge badge-top-right">
+              <img src="assets/personal-logo-clean.png" alt="Team A.S Tech Crest" class="mini-logo" id="secondaryMiniLogo" />
+              <div>
+                <span class="mini-badge-title" id="secondaryBadgeTitle">TEAM A.S TECH</span>
+                <span class="mini-badge-sub" id="secondaryBadgeSub">EST. 2019 • ODISHA</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <span class="gold-spark" aria-hidden="true">✦</span>
+              <div>
+                <span class="mini-badge-title gold-text">LEARN • EARN • FREEDOM</span>
+                <span class="mini-badge-sub">OFFICIAL @ASTECHOFFER</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Toggle Switch -->
+          <div class="logo-switcher" role="tablist" aria-label="Switch displayed logo">
+            <button type="button" class="switch-btn active" data-target="channel" role="tab" aria-selected="true">
+              CHANNEL LOGO
+            </button>
+            <button type="button" class="switch-btn" data-target="personal" role="tab" aria-selected="false">
+              PERSONAL LOGO
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Hint -->
+      <a href="#stats" class="scroll-hint" aria-label="Scroll to highlights">
+        <span>SCROLL TO EXPLORE</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="stats-section" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-value gold-text"><span class="counter" data-target="2019">0</span></div>
+            <div class="stat-label">CRYPTO SINCE</div>
+            <div class="stat-sub">Early Web3 Explorer</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-value cyan-text"><span class="counter" data-target="7" data-suffix="+">0</span></div>
+            <div class="stat-label">YEARS EXPERIENCE</div>
+            <div class="stat-sub">Cycles, Testnets &amp; L1/L2</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-value gold-text"><span class="counter" data-target="4" data-suffix="+">0</span></div>
+            <div class="stat-label">CORE ECOSYSTEMS</div>
+            <div class="stat-sub">Aptos • Arbitrum • Sui • Solana</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-value emerald-text">24/7</div>
+            <div class="stat-label">CHANNEL UPDATES</div>
+            <div class="stat-sub">@astechoffer Community</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / PERSONAL PROFILE -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // PERSONAL IDENTITY</span>
+          <h2 class="section-title">ABOUT <span class="gradient-gold-cyan">༒🆁🅰🅹🅰༒</span></h2>
+          <p class="section-subtitle">
+            Dedicated crypto enthusiast, early-project tracker, and founder of <strong>Team A.S TECH</strong> — proudly representing Bhubaneswar, Odisha in the global Web3 space.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Profile Identity Card -->
+          <div class="glass-card profile-card tilt-card reveal">
+            <div class="profile-banner">
+              <div class="profile-avatar-wrap">
+                <img src="assets/personal-logo-clean.png" alt="Team A.S Tech Personal Logo" class="profile-avatar" />
+              </div>
+              <div class="profile-badges">
+                <span class="tag tag-gold">ADMIN</span>
+                <span class="tag tag-cyan">SINCE 2019</span>
+                <span class="tag tag-ember">TEAM A.S TECH</span>
+              </div>
+            </div>
+
+            <h3 class="profile-card-name"><span class="highlight-name">ANUBHABA SWAIN</span> <span class="subtle-alias">༒🆁🅰🅹🅰༒</span></h3>
+            <p class="profile-tagline">Crypto Enthusiast • Tech Background • Community Admin</p>
+
+            <p class="profile-personal-bio">
+              Hi, I&rsquo;m <strong>Anubhaba Swain</strong> (known in Web3 as <strong>༒🆁🅰🅹🅰༒</strong>) from Bhubaneswar, Odisha. Alongside my <strong>Computer Science &amp; Engineering</strong> background in Python and web development, I&rsquo;ve been deeply exploring crypto, early Layer-1/Layer-2 projects, and Web3 ecosystems since <strong>2019</strong> — sharing genuine updates and guides with the community on <strong>@astechoffer</strong>.
+            </p>
+
+            <ul class="info-list">
+              <li>
+                <span class="info-key">LOCATION</span>
+                <span class="info-val">Bhubaneswar, Odisha, India</span>
+              </li>
+              <li>
+                <span class="info-key">GRADUATION</span>
+                <span class="info-val">B.Tech — NIIS Institute of Engineering &amp; Technology, Bhubaneswar</span>
+              </li>
+              <li>
+                <span class="info-key">TECH STACK</span>
+                <span class="info-val">Python • Django • SQL • Web Dev</span>
+              </li>
+              <li>
+                <span class="info-key">EXPERIENCE</span>
+                <span class="info-val">Active in Crypto since 2019 (7+ Years)</span>
+              </li>
+              <li>
+                <span class="info-key">EMAIL</span>
+                <span class="info-val">
+                  <a href="mailto:anubhabaswainraja@gmail.com">anubhabaswainraja@gmail.com</a>
+                </span>
+              </li>
+              <li>
+                <span class="info-key">CHANNEL</span>
+                <span class="info-val">
+                  <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer">@astechoffer</a>
+                </span>
+              </li>
+              <li>
+                <span class="info-key">VISION</span>
+                <span class="info-val gold-text">LEARN • EARN • FREEDOM</span>
+              </li>
+            </ul>
+
+            <div class="profile-card-actions">
+              <a href="mailto:anubhabaswainraja@gmail.com" class="btn btn-gold btn-sm">
+                <span class="btn-shine" aria-hidden="true"></span>
+                EMAIL ME
+              </a>
+              <button type="button" class="btn btn-outline-cyan btn-sm copy-btn" data-copy="anubhabaswainraja@gmail.com" data-label="EMAIL COPIED">
+                COPY MAIL
+              </button>
+            </div>
+          </div>
+
+          <!-- Skills & Focus Areas -->
+          <div class="about-pillars">
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon icon-gold">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h4>Early Project Discovery</h4>
+                <p>Spotting promising Web3 protocols, emerging Layer-1/Layer-2 networks, and early ecosystem campaigns before mainstream hype.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon icon-cyan">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Multi-Chain Hands-On Experience</h4>
+                <p>Practical experience navigating Aptos, Arbitrum, Sui, Solana, and EVM testnets, wallets, bridges, and on-chain quests since 2019.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon icon-ember">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Community Guidance &amp; Alpha</h4>
+                <p>Sharing step-by-step updates, safety reminders, and educational crypto content regularly with followers on <strong>@astechoffer</strong>.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon icon-emerald">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Market Cycle Resilience</h4>
+                <p>Navigating bull runs, bear markets, and Web3 shifts from 2019 onward with a long-term mindset centered on learning and smart risk awareness.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card education-card reveal">
+              <div class="pillar-icon icon-gold">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Tech Background &amp; Education</h4>
+                <p>
+                  <strong>B.Tech Graduate</strong> — NIIS Institute of Engineering &amp; Technology, Bhubaneswar.<br />
+                  Hands-on with Python, Django, SQL, HTML/CSS &amp; full-stack web deployment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKING PROFILE: EARLY PROJECTS & TWITTER HANDLES -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // WORKING PROFILE</span>
+          <h2 class="section-title">EARLY PROJECTS &amp; <span class="gradient-gold-cyan">ECOSYSTEMS</span></h2>
+          <p class="section-subtitle">
+            Key blockchain ecosystems and early-stage projects I have worked with, explored, and shared with the community. Direct official X (Twitter) handles below.
+          </p>
+        </div>
+
+        <!-- Filter Buttons (ALL CAPS) -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter ecosystems">
+          <button type="button" class="filter-btn active" data-filter="all">ALL PROJECTS</button>
+          <button type="button" class="filter-btn" data-filter="move">MOVE L1</button>
+          <button type="button" class="filter-btn" data-filter="l2">LAYER 2</button>
+          <button type="button" class="filter-btn" data-filter="speed">HIGH-SPEED L1</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- APTOS -->
+          <article class="glass-card project-card tilt-card reveal" data-category="move" data-project="aptos">
+            <div class="project-top">
+              <div class="project-logo-box project-aptos">
+                <!-- Clean Aptos-inspired layered lines SVG -->
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M23.6 9.5H19.4L17.6 11.7H8.4L6.9 13.7H16.1L14.3 15.9H5.4L4 17.9H12.9L11.1 20.1H6.6L8.4 22.1H12.6L14.4 19.9H23.6L25.1 17.9H15.9L17.7 15.7H26.6L28 13.7H19.1L20.9 11.5H25.4L23.6 9.5Z" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="project-tag">LAYER 1 • MOVE</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>APTOS</h3>
+                <span class="verified-handle">@Aptos</span>
+              </div>
+              <p>
+                Next-generation Move-based Layer 1 focused on safety, speed, and upgradeability. Followed and covered from early testnet &amp; ecosystem launch phases.
+              </p>
+              <div class="project-meta">
+                <span>EARLY ECOSYSTEM</span>
+                <span>•</span>
+                <span>TESTNET &amp; COMMUNITY</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://x.com/Aptos" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <span class="btn-shine" aria-hidden="true"></span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                APTOS • @APTOS
+              </a>
+              <button type="button" class="btn btn-glass btn-sm open-modal-btn" data-project="aptos">
+                DETAILS
+              </button>
+            </div>
+          </article>
+
+          <!-- ARBITRUM -->
+          <article class="glass-card project-card tilt-card reveal" data-category="l2" data-project="arbitrum">
+            <div class="project-top">
+              <div class="project-logo-box project-arbitrum">
+                <!-- Clean Arbitrum-inspired hex/A SVG -->
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M16 3L27.5 9.6V22.4L16 29L4.5 22.4V9.6L16 3Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                  <path d="M12.5 22L16.5 11.5L19.5 11.5L23.5 22H20.4L18 15L15.6 22H12.5Z" fill="currentColor"/>
+                  <path d="M9 19.5L12.5 10.5H15L11.5 19.5H9Z" fill="#38BDF8"/>
+                </svg>
+              </div>
+              <span class="project-tag">LAYER 2 • ROLLUP</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>ARBITRUM</h3>
+                <span class="verified-handle">@arbitrum</span>
+              </div>
+              <p>
+                Leading Ethereum optimistic rollup scaling DeFi with ultra-low fees. Actively explored early Odyssey campaigns, bridges, and Layer-2 dApps.
+              </p>
+              <div class="project-meta">
+                <span>ETHEREUM L2</span>
+                <span>•</span>
+                <span>DEFI &amp; CAMPAIGNS</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://x.com/arbitrum" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <span class="btn-shine" aria-hidden="true"></span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                ARBITRUM • @ARBITRUM
+              </a>
+              <button type="button" class="btn btn-glass btn-sm open-modal-btn" data-project="arbitrum">
+                DETAILS
+              </button>
+            </div>
+          </article>
+
+          <!-- SUI -->
+          <article class="glass-card project-card tilt-card reveal" data-category="move" data-project="sui">
+            <div class="project-top">
+              <div class="project-logo-box project-sui">
+                <!-- Clean Sui droplet SVG -->
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M16 4C16 4 7 13.4 7 19.5C7 24.5 11 28.5 16 28.5C21 28.5 25 24.5 25 19.5C25 13.4 16 4 16 4Z" stroke="currentColor" stroke-width="2.2" fill="none"/>
+                  <path d="M12.2 19.6C12.2 17.5 14.5 16.4 16 14.6C17.5 16.4 19.8 17.5 19.8 19.6C19.8 21.8 18.1 23.5 16 23.5C13.9 23.5 12.2 21.8 12.2 19.6Z" fill="currentColor" fill-opacity="0.7"/>
+                </svg>
+              </div>
+              <span class="project-tag">LAYER 1 • MOVE</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>SUI</h3>
+                <span class="verified-handle">@SuiNetwork</span>
+              </div>
+              <p>
+                Object-centric Move Layer 1 designed for instant settlement and Web3 apps. Tracked from early devnet/testnet updates and shared ecosystem guides.
+              </p>
+              <div class="project-meta">
+                <span>EARLY ECOSYSTEM</span>
+                <span>•</span>
+                <span>TESTNET &amp; ON-CHAIN</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://x.com/SuiNetwork" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <span class="btn-shine" aria-hidden="true"></span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                SUI • @SUINETWORK
+              </a>
+              <button type="button" class="btn btn-glass btn-sm open-modal-btn" data-project="sui">
+                DETAILS
+              </button>
+            </div>
+          </article>
+
+          <!-- SOLANA -->
+          <article class="glass-card project-card tilt-card reveal" data-category="speed" data-project="solana">
+            <div class="project-top">
+              <div class="project-logo-box project-solana">
+                <!-- Clean Solana parallel bars SVG -->
+                <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M7 22.5L9.7 19.8H25L22.3 22.5H7Z" fill="currentColor"/>
+                  <path d="M7 11.5L9.7 8.8H25L22.3 11.5H7Z" fill="#22C55E"/>
+                  <path d="M25 17L22.3 14.3H7L9.7 17H25Z" fill="#38BDF8"/>
+                </svg>
+              </div>
+              <span class="project-tag">LAYER 1 • SVM</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>SOLANA</h3>
+                <span class="verified-handle">@solana</span>
+              </div>
+              <p>
+                High-throughput blockchain powering fast DeFi, NFTs, and consumer Web3 apps. Covered early Solana ecosystem projects, wallets, and community events.
+              </p>
+              <div class="project-meta">
+                <span>HIGH-SPEED L1</span>
+                <span>•</span>
+                <span>DEFI &amp; EARLY APPS</span>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://x.com/solana" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <span class="btn-shine" aria-hidden="true"></span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                SOLANA • @SOLANA
+              </a>
+              <button type="button" class="btn btn-glass btn-sm open-modal-btn" data-project="solana">
+                DETAILS
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Quick Capital-Letter Handle Dock -->
+        <div class="handle-dock reveal">
+          <span class="dock-label">QUICK X / TWITTER HANDLES:</span>
+          <div class="dock-buttons">
+            <a href="https://x.com/Aptos" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-xs">APTOS ↗</a>
+            <a href="https://x.com/AptosLabs" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-xs">APTOS LABS ↗</a>
+            <a href="https://x.com/arbitrum" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-xs">ARBITRUM ↗</a>
+            <a href="https://x.com/SuiNetwork" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-xs">SUI NETWORK ↗</a>
+            <a href="https://x.com/solana" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-xs">SOLANA ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY TIMELINE -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // CRYPTO TIMELINE</span>
+          <h2 class="section-title">JOURNEY SINCE <span class="gradient-gold-cyan">2019</span></h2>
+          <p class="section-subtitle">
+            Years of consistent learning, adapting through market cycles, and sharing verified Web3 knowledge with the community.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <div class="timeline-item left reveal">
+            <div class="timeline-dot gold-dot" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-year">2019</span>
+              <h3>First Step Into Crypto</h3>
+              <p>Entered the blockchain space from Bhubaneswar, Odisha — learning Bitcoin fundamentals, exchanges, wallet security, and market psychology.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right reveal">
+            <div class="timeline-dot cyan-dot" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-year">2020 – 2021</span>
+              <h3>DeFi Wave &amp; Team A.S TECH</h3>
+              <p>Explored Ethereum DeFi protocols, altcoin cycles, and built the foundation of Team A.S TECH to help beginners learn crypto safely.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left reveal">
+            <div class="timeline-dot gold-dot" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-year">2022 – 2023</span>
+              <h3>Early L1/L2 &amp; Testnet Era</h3>
+              <p>Focused deeply on early-stage projects and ecosystems like <strong>Aptos</strong>, <strong>Arbitrum</strong>, and <strong>Sui</strong> — tracking guides, tasks, and community updates.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right reveal">
+            <div class="timeline-dot cyan-dot" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-year">2024 – PRESENT</span>
+              <h3>Solana, Web3 Space &amp; @astechoffer</h3>
+              <p>Expanding coverage across <strong>Solana</strong> and next-gen Web3 ecosystems while posting regular updates on <strong>@astechoffer</strong> under the motto <em>Learn • Earn • Freedom</em>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHANNEL SPOTLIGHT -->
+    <section class="section" id="channel">
+      <div class="container">
+        <div class="channel-showcase glass-card reveal">
+          <div class="channel-glow-top" aria-hidden="true"></div>
+
+          <div class="channel-grid">
+            <div class="channel-logo-stage">
+              <div class="channel-ring">
+                <img src="assets/channel-logo.jpg" alt="ASTECH EARNING — Learn • Earn • Freedom" class="channel-logo-img" />
+              </div>
+              <div class="channel-motto">
+                <span class="motto-learn">LEARN</span>
+                <span class="motto-dot">•</span>
+                <span class="motto-earn">EARN</span>
+                <span class="motto-dot">•</span>
+                <span class="motto-freedom">FREEDOM</span>
+              </div>
+            </div>
+
+            <div class="channel-content">
+              <span class="section-kicker">04 // OFFICIAL COMMUNITY CHANNEL</span>
+              <h2 class="channel-title">ASTECH <span class="gold-text">EARNING</span></h2>
+              <p class="channel-handle-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                @astechoffer
+              </p>
+
+              <p class="channel-desc">
+                Channel me maine <strong>bahat kuch post kiya hai</strong> — early crypto project guides, Web3 updates, ecosystem opportunities, and practical learnings directly curated by <strong>༒🆁🅰🅹🅰༒</strong>. Check out the channel to stay ahead in Web3.
+              </p>
+
+              <div class="channel-features">
+                <div class="cf-item"><span class="gold-spark">✦</span> Early Crypto &amp; Web3 Project Posts</div>
+                <div class="cf-item"><span class="gold-spark">✦</span> L1/L2 Guides (Aptos, Arbitrum, Sui, Solana)</div>
+                <div class="cf-item"><span class="gold-spark">✦</span> Testnet Alerts &amp; Ecosystem Updates</div>
+                <div class="cf-item"><span class="gold-spark">✦</span> Direct Community Updates from Admin</div>
+              </div>
+
+              <div class="channel-actions">
+                <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+                  <span class="btn-shine" aria-hidden="true"></span>
+                  JOIN @ASTECHOFFER NOW ↗
+                </a>
+                <button type="button" class="btn btn-outline-cyan btn-lg copy-btn" data-copy="@astechoffer" data-label="HANDLE COPIED">
+                  COPY @ASTECHOFFER
+                </button>
+              </div>
+
+              <p class="disclaimer-note">
+                NOTE: Shared content is for educational &amp; informational purposes only. Always do your own research (DYOR) before engaging with any crypto project.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 // CONNECT WITH ADMIN</span>
+          <h2 class="section-title">GET IN <span class="gradient-gold-cyan">TOUCH</span></h2>
+          <p class="section-subtitle">
+            For collaborations, Web3 discussions, project promotions, or community inquiries — reach out directly via email or Telegram.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="glass-card contact-card reveal">
+              <div class="contact-icon icon-gold">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">EMAIL ID</span>
+                <a href="mailto:anubhabaswainraja@gmail.com" class="contact-value">anubhabaswainraja@gmail.com</a>
+                <div class="contact-card-btns">
+                  <a href="mailto:anubhabaswainraja@gmail.com" class="btn btn-gold btn-xs">SEND EMAIL</a>
+                  <button type="button" class="btn btn-glass btn-xs copy-btn" data-copy="anubhabaswainraja@gmail.com" data-label="EMAIL COPIED">COPY</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card contact-card reveal">
+              <div class="contact-icon icon-cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">TELEGRAM CHANNEL</span>
+                <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="contact-value">@astechoffer</a>
+                <div class="contact-card-btns">
+                  <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-xs">OPEN CHANNEL ↗</a>
+                  <button type="button" class="btn btn-glass btn-xs copy-btn" data-copy="@astechoffer" data-label="HANDLE COPIED">COPY</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card contact-card reveal">
+              <div class="contact-icon icon-ember">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">BASE LOCATION</span>
+                <span class="contact-value">Bhubaneswar, Odisha, India</span>
+                <span class="contact-sub">Available for global Web3 collaborations</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Message Form (opens mailto cleanly) -->
+          <form class="glass-card contact-form reveal" id="contactForm">
+            <h3>SEND A DIRECT <span class="gold-text">MESSAGE</span></h3>
+            <p class="form-sub">Compose your message below — it opens straight in your email app addressed to <code>anubhabaswainraja@gmail.com</code>.</p>
+
+            <div class="form-group">
+              <label for="senderName">YOUR NAME / HANDLE</label>
+              <input type="text" id="senderName" name="senderName" placeholder="e.g. Alex / @alex_web3" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">TOPIC</label>
+              <select id="subject" name="subject">
+                <option value="Web3 Collaboration / Early Project">Web3 Collaboration / Early Project</option>
+                <option value="Community / Channel Inquiry (@astechoffer)">Community / Channel Inquiry (@astechoffer)</option>
+                <option value="General Crypto Connect">General Crypto Connect</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">MESSAGE</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message for ༒🆁🅰🅹🅰༒ [A.S-TECH ADMIN]..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-lg btn-full">
+              <span class="btn-shine" aria-hidden="true"></span>
+              LAUNCH MESSAGE VIA EMAIL ↗
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logos">
+          <img src="assets/personal-logo-clean.png" alt="Team A.S Tech Logo" class="footer-logo" />
+          <span class="footer-divider">×</span>
+          <img src="assets/channel-logo.jpg" alt="ASTECH EARNING Logo" class="footer-logo footer-logo-round" />
+        </div>
+        <div class="footer-info">
+          <div class="footer-name">CRYPTO ENTHUSIAST — A-S TECH ADMIN [WEB3]</div>
+          <div class="footer-meta">༒🆁🅰🅹🅰༒ (Anubhaba Swain) • Bhubaneswar, Odisha • @astechoffer</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://x.com/Aptos" target="_blank" rel="noopener noreferrer">APTOS</a>
+        <a href="https://x.com/arbitrum" target="_blank" rel="noopener noreferrer">ARBITRUM</a>
+        <a href="https://x.com/SuiNetwork" target="_blank" rel="noopener noreferrer">SUI</a>
+        <a href="https://x.com/solana" target="_blank" rel="noopener noreferrer">SOLANA</a>
+        <a href="https://t.me/astechoffer" target="_blank" rel="noopener noreferrer" class="gold-text">@ASTECHOFFER</a>
+      </div>
+
+      <button type="button" class="btn btn-outline-gold btn-xs" id="backToTop">
+        BACK TO TOP ↑
+      </button>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> A.S-TECH ADMIN • LEARN • EARN • FREEDOM</span>
+      <span>Built for Web3 Space</span>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box glass-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <div class="modal-header">
+        <span class="project-tag" id="modalTag">LAYER 1</span>
+        <h3 id="modalTitle">PROJECT</h3>
+        <span class="verified-handle" id="modalHandle">@handle</span>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-highlights" id="modalHighlights"></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm" id="modalTwitterBtn">
+          <span class="btn-shine" aria-hidden="true"></span>
+          FOLLOW ON X ↗
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-sm" id="modalSecondaryBtn" style="display:none;">
+          SECONDARY HANDLE ↗
+        </a>
+        <button type="button" class="btn btn-glass btn-sm" id="modalDismiss">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
